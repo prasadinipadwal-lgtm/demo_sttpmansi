@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Running on azure 🚀"
+    return "Great,Running on azure 🚀"
 
 if __name__ == "__main__":
     app.run()
